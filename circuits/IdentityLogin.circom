@@ -9,8 +9,7 @@ template Identity() {
     component hashCheck = Poseidon(1);
 
     hashCheck.inputs[0] <== secret;
-
     hash === hashCheck.out;
 }
 
-component main = Identity();
+component main {public [hash]} = Identity();

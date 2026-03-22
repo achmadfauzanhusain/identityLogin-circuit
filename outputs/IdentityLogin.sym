@@ -1,5 +1,5 @@
-1,1,70,main.secret
-2,2,70,main.hash
+1,1,70,main.hash
+2,2,70,main.secret
 3,-1,69,main.hashCheck.out
 4,-1,69,main.hashCheck.inputs[0]
 5,-1,68,main.hashCheck.pEx.out[0]
